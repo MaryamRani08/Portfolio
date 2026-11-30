@@ -15,6 +15,8 @@ function Header() {
           Software engineer turned AI student, building machine learning and
           web applications. Open to Werkstudent and thesis roles in AI/ML.
         </p>
+        <CTA />
+        <HeaderSocials />
         <HeaderSocials />
 
         <a href='#contact' className='scroll_down'>Scroll Down</a>
