@@ -16,7 +16,7 @@ My personal portfolio website, built with React. It introduces my background in 
 
 ## Tech Stack
 
-- [React 18](https://react.dev/) (Create React App)
+- [React 18](https://react.dev/) with [Vite](https://vite.dev/)
 - CSS (custom properties for theming)
 - [React Icons](https://react-icons.github.io/react-icons/)
 - [EmailJS](https://www.emailjs.com/) for the contact form
@@ -32,7 +32,7 @@ npm install
 npm start
 ```
 
-The site opens at http://localhost:3000.
+The site opens at http://localhost:5173.
 
 To create a production build:
 

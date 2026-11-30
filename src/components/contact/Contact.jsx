@@ -38,9 +38,9 @@ const Contact = () => {
               Email
             </h4>
             <h5>
-            maryyamrani42@gmail.com
+            maryamrani0822@gmail.com
             </h5>
-            <a href='mailto:maryyamrani42@gmail.com'>
+            <a href='mailto:maryamrani0822@gmail.com'>
               Send a message
             </a>
           </article>
