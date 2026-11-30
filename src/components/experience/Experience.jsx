@@ -6,11 +6,32 @@ import { BsPatchCheckFill } from 'react-icons/bs'
 const skillGroups = [
   {
     title: 'AI & Machine Learning',
-    skills: ['Python', 'PyTorch', 'scikit-learn', 'NumPy & Pandas', 'RAG / LLMs', 'Jupyter', 'Search & planning algorithms'],
+    skills: [
+      'Python',
+      'PyTorch',
+      'TensorFlow / Keras',
+      'OpenCV',
+      'Hugging Face',
+      'LLMs & AI agents',
+      'RAG',
+      'NumPy & Pandas',
+      'scikit-image',
+      'Search & planning algorithms',
+    ],
   },
   {
     title: 'Software Engineering',
-    skills: ['JavaScript', 'React', 'HTML & CSS', 'Java', 'PHP & MySQL', 'Git'],
+    skills: [
+      'C++',
+      'Java',
+      'JavaScript & React',
+      'PHP & TYPO3',
+      'SQL',
+      'MATLAB',
+      'Git',
+      'Docker',
+      'Linux',
+    ],
   },
 ]
 
